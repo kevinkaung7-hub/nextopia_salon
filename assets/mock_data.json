@@ -1,0 +1,28 @@
+{
+  "users": [
+    { "id": 1, "fname": "Admin", "lname": "Nextopia", "email": "admin@nextopia.com", "password": "admin123", "phone": "0812345678", "role": "admin" },
+    { "id": 2, "fname": "Mali", "lname": "Srisuk", "email": "demo@nextopia.com", "password": "123456", "phone": "0898765432", "role": "customer" },
+    { "id": 3, "fname": "Krit", "lname": "Wongsa", "email": "krit@example.com", "password": "123456", "phone": "0861112233", "role": "customer" }
+  ],
+  "stylists": [
+    { "id": 1, "name": "Ploy Chaiyaporn", "specialty": "Color & Balayage", "bio": "Ploy turns inspiration photos into soft, lived-in color. Known for seamless balayage and gentle blondes.", "avatar": "https://i.pravatar.cc/400?img=47", "rating": 4.9, "experience_years": 8 },
+    { "id": 2, "name": "Nat Thanakorn", "specialty": "Men's Cuts & Fades", "bio": "Precise fades, classic scissor cuts and beard shaping. Nat keeps it sharp and low-maintenance.", "avatar": "https://i.pravatar.cc/400?img=12", "rating": 4.8, "experience_years": 6 },
+    { "id": 3, "name": "June Rattana", "specialty": "Keratin & Treatments", "bio": "June specialises in smoothing treatments and repairing damaged hair so it feels healthy again.", "avatar": "https://i.pravatar.cc/400?img=45", "rating": 4.7, "experience_years": 10 },
+    { "id": 4, "name": "Ton Phuwadol", "specialty": "Styling & Bridal", "bio": "Updos, waves and event styling. Ton has styled hundreds of weddings and graduation days.", "avatar": "https://i.pravatar.cc/400?img=33", "rating": 4.9, "experience_years": 12 },
+    { "id": 5, "name": "Fah Kanokwan", "specialty": "Cuts & Layers", "bio": "Face-framing layers, bobs and curtain bangs. Fah designs cuts that are easy to style at home.", "avatar": "https://i.pravatar.cc/400?img=44", "rating": 4.6, "experience_years": 4 }
+  ],
+  "services": [
+    { "id": 1, "name": "Haircut & Style", "description": "Consultation, wash, precision cut and blow-dry.", "price": 450, "duration_minutes": 60 },
+    { "id": 2, "name": "Men's Cut", "description": "Clipper or scissor cut with a hot-towel finish.", "price": 300, "duration_minutes": 45 },
+    { "id": 3, "name": "Hair Coloring", "description": "Single-process color from roots to ends, includes toner.", "price": 1800, "duration_minutes": 120 },
+    { "id": 4, "name": "Balayage", "description": "Hand-painted highlights for a natural sun-kissed look.", "price": 3500, "duration_minutes": 180 },
+    { "id": 5, "name": "Keratin Treatment", "description": "Smoothing treatment that reduces frizz for up to 3 months.", "price": 2500, "duration_minutes": 150 },
+    { "id": 6, "name": "Event Styling", "description": "Updo or waves for weddings, parties and graduation.", "price": 1200, "duration_minutes": 75 }
+  ],
+  "bookings": [
+    { "id": 1, "user_id": 2, "stylist_id": 1, "service_id": 4, "date": "2026-12-05", "time": "10:00", "status": "confirmed", "note": "Soft caramel tones please" },
+    { "id": 2, "user_id": 2, "stylist_id": 5, "service_id": 1, "date": "2026-12-18", "time": "14:00", "status": "pending", "note": "" },
+    { "id": 3, "user_id": 3, "stylist_id": 2, "service_id": 2, "date": "2026-12-03", "time": "11:00", "status": "confirmed", "note": "Low fade" },
+    { "id": 4, "user_id": 3, "stylist_id": 3, "service_id": 5, "date": "2026-11-20", "time": "13:00", "status": "completed", "note": "" }
+  ]
+}
